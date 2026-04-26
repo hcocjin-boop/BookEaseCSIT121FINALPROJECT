@@ -1,0 +1,37 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# C++ Build Files
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.cache
+*.tlog
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
+dist/
+build/
+.vscode/
+.idea/
+*.bat
+# Keep RUN.bat and START_BookEase_Web.bat if specifically wanted, but usually not in git
+# Let's keep them as they are core to the user's workflow
+!RUN.bat
+!Start_BookEase_Web.bat
+!BUILD.bat
+!BUILD_PPTX.bat

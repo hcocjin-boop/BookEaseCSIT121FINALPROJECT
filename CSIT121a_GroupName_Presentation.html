@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BookEase — Full-Stack Presentation</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:      #101619;     /* Midnight */
+    --card:    #10232A;     /* Dark Slate */
+    --primary: #EE881A;     /* Amber */
+    --light:   #E2E8F0;
+    --muted:   #64748B;
+    --emerald: #10B981;
+    --rose:    #F43F5E;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #000;
+    color: var(--light);
+    margin: 0;
+  }
+
+  /* ── SLIDE CONTAINER ── */
+  .slide {
+    width: 960px;
+    min-height: 540px;
+    margin: 20px auto;
+    background: var(--bg);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px 80px;
+    border: 1px solid rgba(238, 136, 26, 0.2);
+    box-shadow: 0 40px 100px rgba(0,0,0,.8);
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .slide-num {
+    position: absolute; top: 24px; right: 30px;
+    font-size: 8pt; color: var(--muted); font-weight: 800;
+    letter-spacing: .2em;
+  }
+
+  .accent-bar {
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 6px; background: var(--primary);
+  }
+
+  /* ── SLIDE CONTENT ── */
+  .tag {
+    display: inline-block; font-size: 7.5pt; font-weight: 800;
+    letter-spacing: .25em; text-transform: uppercase;
+    color: var(--primary); margin-bottom: 15px;
+  }
+
+  h1 { font-size: 48pt; font-weight: 800; color: #fff; line-height: 1; margin-bottom: 10px; letter-spacing: -0.03em; }
+  h2 { font-size: 28pt; font-weight: 800; color: #fff; margin-bottom: 25px; line-height: 1.1; }
+  h3 { font-size: 13pt; font-weight: 700; color: var(--primary); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  p, li { font-size: 11pt; color: var(--light); line-height: 1.7; opacity: 0.85; }
+  ul { padding-left: 20px; }
+
+  /* ── GRIDS ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+
+  /* ── CARDS ── */
+  .card {
+    background: var(--card); border-radius: 12px;
+    padding: 24px; border: 1px solid rgba(238, 136, 26, 0.1);
+  }
+  .card h4 { font-size: 10pt; font-weight: 800; color: var(--primary); margin-bottom: 8px; text-transform: uppercase; }
+  .card p { font-size: 9.5pt; margin: 0; line-height: 1.5; }
+
+  /* ── TERMINAL / CODE ── */
+  .terminal {
+    background: #000; padding: 20px; border-radius: 8px;
+    font-family: 'Fira Code', monospace; font-size: 8.5pt;
+    color: var(--emerald); line-height: 1.8; border: 1px solid #222;
+  }
+  .highlight { color: var(--primary); font-weight: 700; }
+
+  /* ── PRINT ── */
+  @media print {
+    body { background: #fff; }
+    .slide { margin: 0; box-shadow: none; border: 1px solid #eee; width: 100%; color: #000; }
+    h1, h2, h3, p, li { color: #000 !important; opacity: 1 !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: TITLE -->
+<div class="slide" style="text-align:center;">
+  <div class="accent-bar"></div>
+  <div class="slide-num">01 / 10</div>
+  <div class="tag">Final Capstone Presentation</div>
+  <h1>BookEase</h1>
+  <p style="font-size:16pt; color:var(--primary); font-weight:300; margin-top:10px;">The Full-Stack Evolution of Reservation Management</p>
+  <div style="margin-top:60px; font-size:9pt; color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">
+    CSIT 121A &nbsp;|&nbsp; [Group Name] &nbsp;|&nbsp; April 2026
+  </div>
+</div>
+
+<!-- SLIDE 2: THE CHALLENGE -->
+<div class="slide">
+  <div class="accent-bar"></div>
+  <div class="slide-num">02 / 10</div>
+  <div class="tag">The Context</div>
+  <h2>The Evolution to Full-Stack</h2>
+  <div class="two-col">
+    <div>
+      <h3>Original Problem</h3>
+      <p>Traditional C++ CLI applications are powerful but lack the <strong>Human-Computer Interaction (HCI)</strong> appeal required for modern business users.</p>
+      <ul style="margin-top:15px;">
+        <li>Opaque Command-Line interface</li>
+        <li>No visual feedback on system status</li>
+        <li>Difficulty for non-technical staff</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The Solution</h3>
+      <p>A hybrid architecture that leverages the <strong>computational reliability of C++</strong> with the <strong>elegance of React</strong>.</p>
+      <div class="card" style="margin-top:15px;">
+        <p><span class="highlight">Result:</span> A professional "Midnight & Amber" cockpit for business orchestration.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 3: ARCHITECTURE -->
+<div class="slide">
+  <div class="accent-bar"></div>
+  <div class="slide-num">03 / 10</div>
+  <div class="tag">Engineering</div>
+  <h2>The Hybrid Architecture</h2>
+  <div class="terminal">
+    [REACT FRONTEND] <br>
+    &nbsp;&nbsp; -> Sidebar | Dashboard | Forms | Toasts <br>
+    &nbsp;&nbsp; | <br>
+    [NODE.JS MIDDLEWARE] <br>
+    &nbsp;&nbsp; -> Express API Server | JSON Orchestrator <br>
+    &nbsp;&nbsp; | <br>
+    [C++ CORE ENGINE] <br>
+    &nbsp;&nbsp; -> OOP Logic | Overlap Detection | File Persistence
+  </div>
+  <p style="margin-top:20px; font-size:10pt;">The C++ engine remains the <strong>Source of Truth</strong>, while Node.js acts as the <strong>Bridge</strong> to a stunning UI.</p>
+</div>
+
+<!-- SLIDE 4: DESIGN SYSTEM -->
+<div class="slide">
+  <div class="accent-bar"></div>
+  <div class="slide-num">04 / 10</div>
+  <div class="tag">Aesthetics</div>
+  <h2>Midnight & Amber Performance</h2>
+  <div class="three-col">
+    <div class="card">
+      <h4>Dark Mode First</h4>
+      <p>Midnight Charcoal (#101619) reduces eye strain during long shifts.</p>
+    </div>
+    <div class="card">
+      <h4>High Contrast</h4>
+      <p>Vibrant Amber (#EE881A) highlights critical actions and status alerts.</p>
+    </div>
+    <div class="card">
+      <h4>Minimalist Tabs</h4>
+      <p>Sidebar-based navigation ensures no tool is more than two clicks away.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px; text-align:center;">
+    <p>Inspired by aircraft cockpit displays: <strong>Functional, Precise, and Professional.</strong></p>
+  </div>
+</div>
+
+<!-- SLIDE 5: FEATURES -->
+<div class="slide">
+  <div class="accent-bar"></div>
+  <div class="slide-num">05 / 10</div>
+  <div class="tag">Capability</div>
+  <h2>Core Intelligence</h2>
+  <div class="two-col">
+    <div>
+      <h3>Engineered Constraints</h3>
+      <ul>
+        <li><strong>Strict Time Windows:</strong> 10:00 AM - 10:00 PM</li>
+        <li><strong>Overlap Collision:</strong> Prevents double-booking via C++ collision detection</li>
+        <li><strong>Polymorphic Types:</strong> Distinct handling for Reservations vs Walk-Ins</li>
+      </ul>
+    </div>
+    <div>
+      <h3>User Experience</h3>
+      <ul>
+        <li><strong>Live Stats:</strong> Real-time revenue and client counters</li>
+        <li><strong>Availability Matrix:</strong> Visual grid of open slots</li>
+        <li><strong>Atomic Saves:</strong> Instant sync to pipe-delimited text files</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 6: HCI PRINCIPLES -->
+<div class="slide">
+  <div class="accent-bar"></div>
+  <div class="slide-num">06 / 10</div>
+  <div class="tag">Interaction Design</div>
+  <h2>HCI Principles Applied</h2>
+  <div class="two-col">
+    <div class="card">
+      <h4>Visibility of Status</h4>
+      <p>Animated sync indicators and "Engine Connected" pulsing lights keep the user informed.</p>
+    </div>
+    <div class="card">
+      <h4>Consistency</h4>
+      <p>Unified "Midnight & Amber" theme prevents context Switching confusion.</p>
+    </div>
+    <div class="card">
+      <h4>User Control</h4>
+      <p>Clear "Cancel" actions and "Clear Filter" buttons provide absolute freedom.</p>
+    </div>
+    <div class="card">
+      <h4>Error Prevention</h4>
+      <p>Live form validation blocks invalid inputs before they reach the C++ Core.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 10: CONCLUSION -->
+<div class="slide" style="text-align:center;">
+  <div class="accent-bar"></div>
+  <div class="slide-num">10 / 10</div>
+  <div class="tag">Final Word</div>
+  <h2>The Future of BookEase</h2>
+  <p>By blending <strong>Native C++ performance</strong> with <strong>Modern Web HCI</strong>, <br> we've created a system that is as robust as it is beautiful.</p>
+  <div style="margin-top:40px;">
+    <span style="color:var(--primary); font-weight:800; font-size:24pt;">Thank You!</span>
+  </div>
+  <p style="margin-top:20px; font-size:10pt; color:var(--muted);">[Group Name] | CSIT 121A Capstone Evolution</p>
+</div>
+
+</body>
+</html>

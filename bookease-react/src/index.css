@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 200 22% 8%;    /* #101619 */
+    --foreground: 210 40% 98%;
+    --card: 200 45% 11%;        /* #10232A */
+    --card-foreground: 210 40% 98%;
+    --popover: 200 45% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 32 87% 52%;      /* #EE881A (Amber) */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 214 28% 26%;   /* #304055 */
+    --secondary-foreground: 210 40% 98%;
+    --muted: 214 28% 20%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 32 87% 52%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214 28% 20%;
+    --input: 214 28% 20%;
+    --ring: 32 87% 52%;
+    --radius: 0.75rem;
+  }
+
+  .light {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 32 87% 52%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 32 87% 52%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  code, pre { font-family: 'Fira Code', monospace; }
+}
+
+/* Smooth page transitions - Reduced for Professionalism */
+.page-fade {
+  opacity: 1;
+}
+
+/* Custom scrollbar - Professional Zinc */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #cbd5e1; }
